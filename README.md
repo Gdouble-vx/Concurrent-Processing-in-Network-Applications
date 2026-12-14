@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="Screenshot 2026-12-14 210502" src="https://github.com/user-attachments/assets/0eb14d34-ca27-4507-b6d2-b3e339a35af6" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-14 210453" src="https://github.com/user-attachments/assets/0b077100-e5a5-4d19-8c71-262291044491" />
 # แบบฝึกหัด: การประมวลผลพร้อมกันในโปรแกรมเครือข่าย (Concurrent Network Programming)
 
 รายวิชา: [ใส่ชื่อรายวิชา เช่น การโปรแกรมเครือข่ายคอมพิวเตอร์]
